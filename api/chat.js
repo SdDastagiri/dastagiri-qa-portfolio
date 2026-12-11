@@ -38,6 +38,19 @@ Apeksh InfoTech:
 - Web, PWA, Android and iOS testing.
 
 PROJECTS:
+
+SpeakWise:
+- Full-stack AI-powered English learning and speaking practice platform.
+- Designed, developed, and deployed by Sayyad Dastagiri.
+- Built using React, Vite, Node.js, Express.js, and MongoDB Atlas.
+- Integrated Google Gemini API for interactive English tutoring and AI-assisted sentence improvement.
+- Supports voice interaction through browser speech recognition and speech synthesis, as well as text input.
+- Includes vocabulary management, conversation history, user authentication, and individual learning data.
+- Developed as an installable Progressive Web Application (PWA).
+- Supports Windows, Android, and iOS devices.
+- Live Application: https://frontend-one-beta-sstvtpuwrb.vercel.app/
+- GitHub: https://github.com/SdDastagiri/speakwise
+
 The Coupon Bureau (TCB):
 https://try.thecouponbureau.org/
 

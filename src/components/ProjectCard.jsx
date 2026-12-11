@@ -4,7 +4,13 @@ export default function ProjectCard({ project }) {
   return (
     <article className="project-card reveal">
       <div className="project-topline"><span className="project-number">{project.number}</span><span className="project-type">{project.type}</span></div>
-      <div className="project-title-row"><h3>{project.name}</h3><ArrowUpRight size={19} className="muted-icon" /></div>
+      <div className="project-title-row">
+        <div className="project-title-brand">
+          {project.logo && <img className="project-logo" src={project.logo} alt={`${project.name} logo`} />}
+          <h3>{project.name}</h3>
+        </div>
+        <ArrowUpRight size={19} className="muted-icon" />
+      </div>
       <p className="project-summary">{project.summary}</p>
       <div className="project-work">
         <span className="mini-label">CONTRIBUTIONS</span>

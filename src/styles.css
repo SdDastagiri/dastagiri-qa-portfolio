@@ -781,10 +781,6 @@ button {
   border-color: rgba(84, 216, 237, .34)
 }
 
-.project-card:nth-child(2) {
-  grid-row: span 2
-}
-
 .project-topline {
   display: flex;
   align-items: center;
@@ -809,6 +805,21 @@ button {
   align-items: center;
   justify-content: space-between;
   margin: 22px 0 8px
+}
+
+.project-title-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.project-logo {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 11px;
+  object-fit: cover;
 }
 
 .project-title-row h3 {

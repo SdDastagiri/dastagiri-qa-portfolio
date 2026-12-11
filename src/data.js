@@ -121,6 +121,44 @@ export const skillGroups = [
 export const projects = [
   {
     number: '01',
+    name: 'SpeakWise',
+    type: 'Full-stack AI learning platform',
+    logo: '/images/speakwise-logo.webp',
+    summary:
+      'An AI-powered English learning and speaking practice platform designed to help users improve communication through interactive conversations, sentence improvement, and vocabulary building.',
+    contributions: [
+      'Designed, developed, and deployed a multi-user Progressive Web Application for English learning and speaking practice.',
+      'Integrated Google Gemini to power interactive English tutoring and AI-assisted sentence improvement.',
+      'Implemented voice-enabled interaction using browser speech recognition and speech synthesis, alongside text-based input.',
+      'Built learning features for vocabulary management and conversation history.',
+      'Developed user authentication and individual learning data experiences.',
+      'Made the application installable and responsive across Windows, Android, and iOS devices.',
+    ],
+    stack: [
+      'React',
+      'Vite',
+      'Node.js',
+      'Express.js',
+      'MongoDB Atlas',
+      'Google Gemini API',
+      'PWA',
+      'Web Speech API',
+      'Vercel',
+      'Render',
+    ],
+    links: [
+      {
+        label: 'Live Demo',
+        url: 'https://frontend-one-beta-sstvtpuwrb.vercel.app/',
+      },
+      {
+        label: 'GitHub Repository',
+        url: 'https://github.com/SdDastagiri/speakwise',
+      },
+    ],
+  },
+  {
+    number: '02',
     name: 'The Coupon Bureau',
     type: 'Digital coupon platform',
     summary:
@@ -163,7 +201,7 @@ export const projects = [
   },
 
   {
-    number: '02',
+    number: '03',
     name: 'POS-SDK',
     type: 'Retail point-of-sale integration',
 
@@ -208,7 +246,7 @@ export const projects = [
   },
 
   {
-    number: '03',
+    number: '04',
     name: 'GITSY',
     type: 'Coupon distribution & consumer wallet',
 
