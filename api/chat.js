@@ -49,7 +49,6 @@ SpeakWise:
 - Developed as an installable Progressive Web Application (PWA).
 - Supports Windows, Android, and iOS devices.
 - Live Application: https://frontend-one-beta-sstvtpuwrb.vercel.app/
-- GitHub: https://github.com/SdDastagiri/speakwise
 
 The Coupon Bureau (TCB):
 https://try.thecouponbureau.org/

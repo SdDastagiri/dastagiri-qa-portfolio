@@ -151,10 +151,6 @@ export const projects = [
         label: 'Live Demo',
         url: 'https://frontend-one-beta-sstvtpuwrb.vercel.app/',
       },
-      {
-        label: 'GitHub Repository',
-        url: 'https://github.com/SdDastagiri/speakwise',
-      },
     ],
   },
   {
